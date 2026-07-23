@@ -1,9 +1,6 @@
-# Antora Playbook for Samples Template
-# A barebones Antora site demonstrating all AsciiDoc features
-
 site:
-  title: Banking Documentation
-  start_page: bank-documentation::index.adoc
+  title: Antora Demo
+  start_page: antora-demo::index.adoc
 
 content:
   sources:
@@ -11,15 +8,12 @@ content:
       branches: HEAD
       start_path: docs
 
-
-        # RBank
-    - url: https://github.com/catherinecc/antora_r_bank.git
-      branches: 'main'
+    - url: https://github.com/catherinecc/Calculator.git
+      branches: release/*
       start_path: docs
 
-        # SBank
-    - url: https://github.com/catherinecc/antora_s_bank.git
-      branches: 'main'
+    - url: https://github.com/catherinecc/NoteBook.git
+      branches: release/*
       start_path: docs
 
 ui:
@@ -28,9 +22,4 @@ ui:
     snapshot: true
 
 output:
-  dir: ./build/site
-
-asciidoc:
-  attributes:
-    source-highlighter: highlight.js
-    icons: font
+  dir: build/site

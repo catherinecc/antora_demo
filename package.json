@@ -9,13 +9,6 @@
     "template",
     "samples"
   ],
-  "homepage": "https://github.com/antora-supplemental/antora-demo-template",
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/antora-supplemental/antora-demo-template.git"
-  },
-  "license": "MIT",
-  "author": "The Dev Center",
   "scripts": {
     "build": "antora antora-playbook.yml",
     "preview": "antora --fetch antora-playbook.yml",

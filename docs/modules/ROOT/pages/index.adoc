@@ -1,54 +1,12 @@
-= Adesso Banking Team Documentation
-:page-title: Home
-:page-nav-title: Home
+= Antora Demo
 
-Welcome to the Adesso Banking Team documentation.
+Welcome to the Antora Demo.
 
-This site serves as the central knowledge base for our team, containing information about team members, projects, onboarding, technical sessions, and release history.
+This documentation portal aggregates documentation from multiple independent repositories.
 
-NOTE: This documentation is maintained using *Documentation as Code* with Antora and Git.
+The following projects are available:
 
-🏦 Banking Documentation Portal
+* Calculator
+* Notebook
 
-Welcome to the Banking Documentation Portal.
-
-Available Applications
-
-🟢 RBank
-Bank based in Netherlands.
-
-🟣 SBank
-Bank based in Scotland.
-
-Select a project from the navigation menu to begin.
-== About Our Team
-
-The Adesso Banking Team develops enterprise banking solutions using modern Java technologies and cloud-native practices.
-
-Our focus areas include:
-
-* Java & Quarkus
-* Apache Camel
-* Kafka & Event-Driven Architecture
-* REST APIs
-* OpenShift
-* Documentation as Code
-
-== Documentation Philosophy
-
-We believe documentation should evolve together with the application.
-
-Every documentation change is:
-* Version controlled
-* Reviewed through Pull Requests
-* Released together with the application
-* Available for every supported release
-
-TIP: Switch between Git branches and rebuild the site to see how the documentation evolves across releases.
-
-== Latest Updates
-
-* Team information kept up to date.
-* Technical sessions documented.
-* Release-specific documentation available.
-* Built with Antora and AsciiDoc.
+Select a project from the navigation menu.

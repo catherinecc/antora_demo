@@ -1,7 +1,6 @@
-name: bank-documentation
-title: Banking Documentation
-version: 'master'
-display_version: 'stable'
-start_page: ROOT:index.adoc
+name: antora-demo
+title: Antora Demo
+version: latest
+
 nav:
   - modules/ROOT/nav.adoc

@@ -1,5 +1,5 @@
 * xref:index.adoc[Home]
 
-* Banking Projects
-** xref:rbank-documentation::index.adoc[RBank]
-** xref:sbank-documentation::index.adoc[SBank]
+* Projects
+** xref:calculator::index.adoc[Calculator]
+** xref:notebook::index.adoc[Notebook]
