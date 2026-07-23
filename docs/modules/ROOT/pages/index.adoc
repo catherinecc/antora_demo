@@ -1,87 +1,54 @@
-= Antora Samples Template
-:navtitle: Home
-:description: A comprehensive demonstration of AsciiDoc features in Antora.
+= Adesso Banking Team Documentation
+:page-title: Home
+:page-nav-title: Home
 
-Welcome to the *Antora Samples Template*.
-This documentation showcases all the AsciiDoc elements supported by Antora.
+Welcome to the Adesso Banking Team documentation.
 
-== Getting Started
+This site serves as the central knowledge base for our team, containing information about team members, projects, onboarding, technical sessions, and release history.
 
-This template provides sample pages demonstrating every major AsciiDoc feature.
-Use it as a reference or starting point for your own documentation.
+NOTE: This documentation is maintained using *Documentation as Code* with Antora and Git.
 
-== Features Overview
+🏦 Banking Documentation Portal
 
-[cols="1,2"]
-|===
-| Feature | Description
+Welcome to the Banking Documentation Portal.
 
-| xref:typography.adoc[Typography]
-| Headings, paragraphs, inline formatting, and links
+Available Applications
 
-| xref:code-blocks.adoc[Code Blocks]
-| Syntax-highlighted source code examples
+🟢 RBank
+Bank based in Netherlands.
 
-| xref:admonitions.adoc[Admonitions]
-| Note, tip, warning, caution, and important blocks
+🟣 SBank
+Bank based in Scotland.
 
-| xref:tables.adoc[Tables]
-| Various table layouts and styles
+Select a project from the navigation menu to begin.
+== About Our Team
 
-| xref:blocks.adoc[Blocks & Quotes]
-| Sidebars, examples, quotes, and literal blocks
+The Adesso Banking Team develops enterprise banking solutions using modern Java technologies and cloud-native practices.
 
-| xref:lists.adoc[Lists]
-| Ordered, unordered, and description lists
+Our focus areas include:
 
-| xref:images.adoc[Images & Media]
-| Image blocks and figure captions
-|===
+* Java & Quarkus
+* Apache Camel
+* Kafka & Event-Driven Architecture
+* REST APIs
+* OpenShift
+* Documentation as Code
 
-== Quick Example
+== Documentation Philosophy
 
-Here's a quick code example:
+We believe documentation should evolve together with the application.
 
-[source,javascript]
-----
-// Hello world in JavaScript
-function greet(name) {
-  console.log(`Hello, ${name}!`);
-}
+Every documentation change is:
+* Version controlled
+* Reviewed through Pull Requests
+* Released together with the application
+* Available for every supported release
 
-greet('World');
-----
+TIP: Switch between Git branches and rebuild the site to see how the documentation evolves across releases.
 
-TIP: Explore each page to see the full range of AsciiDoc capabilities.
+== Latest Updates
 
-== Installation
-
-Clone this repository and build with Antora:
-
-[source,bash]
-----
-git clone https://github.com/the-dev-center/antora-demo-template.git
-cd antora-demo-template
-pnpm install
-pnpm build
-----
-
-Then configure your `antora-playbook.yml`:
-
-[source,yaml]
-----
-site:
-  title: My Documentation
-  start_page: component::index.adoc
-
-content:
-  sources:
-    - url: .
-      branches: HEAD
-      start_path: docs
-
-ui:
-  bundle:
-    url: https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/HEAD/raw/build/ui-bundle.zip?job=bundle-stable
-    snapshot: true
-----
+* Team information kept up to date.
+* Technical sessions documented.
+* Release-specific documentation available.
+* Built with Antora and AsciiDoc.

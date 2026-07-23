@@ -3,12 +3,23 @@
 
 site:
   title: Banking Documentation
-  start_page: rbank-documentation::index.adoc
+  start_page: bank-documentation::index.adoc
 
 content:
   sources:
     - url: .
       branches: HEAD
+      start_path: docs
+
+
+        # RBank
+    - url: https://github.com/catherinecc/antora_r_bank.git
+      branches: 'main'
+      start_path: docs
+
+        # SBank
+    - url: https://github.com/catherinecc/antora_s_bank.git
+      branches: 'main'
       start_path: docs
 
 ui:

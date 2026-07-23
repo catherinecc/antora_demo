@@ -80,23 +80,15 @@ This builds the site and opens it in your browser at http://localhost:8080.
 
 [source]
 ----
-antora-demo/
-├── docs/
-│   ├── antora.yml              # Component descriptor
-│   └── modules/ROOT/
-│       ├── nav.adoc            # Navigation
-│       └── pages/              # Sample pages
-│           ├── index.adoc
-│           ├── typography.adoc
-│           ├── code-blocks.adoc
-│           ├── admonitions.adoc
-│           ├── tables.adoc
-│           ├── blocks.adoc
-│           ├── lists.adoc
-│           └── images.adoc
-├── antora-playbook.yml         # Antora playbook
-├── package.json
-└── README.adoc
+antora-demo (Playbook only)
+        │
+        ├──────── RBank
+        │           antora.yml
+        │           pages
+        │
+        └──────── SBank
+                    antora.yml
+                    pages
 ----
 
 == Using This Template

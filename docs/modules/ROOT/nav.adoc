@@ -1,8 +1,5 @@
 * xref:index.adoc[Home]
-* xref:typography.adoc[Typography]
-* xref:code-blocks.adoc[Code Blocks]
-* xref:admonitions.adoc[Admonitions]
-* xref:tables.adoc[Tables]
-* xref:blocks.adoc[Blocks & Quotes]
-* xref:lists.adoc[Lists]
-* xref:images.adoc[Images & Media]
+
+* Banking Projects
+** xref:rbank-documentation::index.adoc[RBank]
+** xref:sbank-documentation::index.adoc[SBank]
